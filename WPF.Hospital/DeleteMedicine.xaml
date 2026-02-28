@@ -1,0 +1,42 @@
+﻿<Window x:Class="WPF.Hospital.DeleteMedicine"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPF.Hospital"
+        mc:Ignorable="d"
+        Title="Delete Medicine"
+        Height="200"
+        Width="400"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="120"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <!-- HEADER -->
+        <TextBlock Text="Delete Medicine" Grid.ColumnSpan="2" FontSize="20" FontWeight="Bold" Margin="0,0,0,15"/>
+
+        <!-- MEDICINE ID INPUT -->
+        <Label Grid.Row="1" Content="Medicine ID:" VerticalAlignment="Center"/>
+        <TextBox x:Name="tbMedicineId" Grid.Row="1" Grid.Column="1" Margin="0,5"/>
+
+        <!-- DELETE BUTTON -->
+        <Button Grid.Row="2" Grid.ColumnSpan="2"
+                Content="Delete Medicine"
+                Height="35"
+                Margin="0,15,0,0"
+                Background="#E53935"
+                Foreground="White"
+                FontWeight="SemiBold"
+                BorderThickness="0"
+                Click="btnDelete_Click"/>
+    </Grid>
+</Window>
