@@ -81,7 +81,7 @@
                                 Content="Add Medicine" Click="btnAddMedicine_Click"/>
                         <Button Content="Delete Medicine"/>
                         <Button x:Name="btnAllMedicine"
-                                Content="View All Medicine"/>
+                                Content="View All Medicine" Click="btnAllMedicine_Click"/>
                     </StackPanel>
                 </StackPanel>
             </Border>

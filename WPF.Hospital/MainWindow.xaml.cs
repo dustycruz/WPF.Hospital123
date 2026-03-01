@@ -51,5 +51,11 @@ namespace WPF.Hospital
             AddMedicine addMedicine = new AddMedicine(_medicineservice);
             addMedicine.ShowDialog();
         }
+
+        private void btnAllMedicine_Click(object sender, RoutedEventArgs e)
+        {
+            AllMedicines allMedicines = new AllMedicines(_medicineservice);
+            allMedicines.ShowDialog();
+        }
     }
 }

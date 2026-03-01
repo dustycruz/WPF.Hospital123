@@ -57,7 +57,7 @@ namespace WPF.Hospital.Service
 
         public List<Medicine> GetAll()
         {
-            throw new NotImplementedException();
+            return _medicineRepository.GetAll().ToList();
         }
     }
 }
